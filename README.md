@@ -1,15 +1,92 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building scalable QA automation frameworks and experimenting with AI-assisted testing workflows.<br><br>👯 I’m looking to collaborate on<br>Test automation, Playwright/Python frameworks, and practical GenAI use cases in QA.<br><br>🤝 I’m looking for help with<br>Advanced LLM agents, autonomous test orchestration, and AI-driven debugging techniques.<br><br>🌱 I’m currently learning<br>LLM internals, AI agents, probability chaining, and compute-efficient model design.<br><br>💬 Ask me about<br>QA architecture, automation strategy, CI/CD, Playwright, Python, and AI in testing.<br><br>⚡ Fun fact<br>I enjoy breaking systems to improve them — and sometimes build mini-GPTs just to understand how they think 😄
+# Sanjay Singh | QA Automation Architect
 
+**Quality Engineering • Automation Architecture • Playwright • API Testing • CI/CD • AI-assisted QA**
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sanj29&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sanj29&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sanj29&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I am a QA engineering professional with **15.5+ years of experience** across software quality, test automation, framework architecture, and engineering enablement. I focus on building maintainable automation solutions that improve release confidence, shorten feedback loops, and make quality measurable.
+
+I work across UI and API automation, test strategy, CI/CD integration, cross-browser execution, and practical AI-assisted testing workflows.
+
+## What I bring
+
+- **QA strategy and architecture:** automation roadmaps, framework design, test pyramid, risk-based coverage, and quality gates.
+- **UI automation:** Playwright with TypeScript/Java, Selenium, WebdriverIO, and Cypress.
+- **API automation:** Playwright APIRequestContext, REST Assured, Karate, and Postman.
+- **Programming:** TypeScript, JavaScript, Java, and Python.
+- **CI/CD and platforms:** GitHub Actions, Jenkins, GitLab CI, Azure Pipelines, Docker, Kubernetes, AWS, and Azure.
+- **Quality engineering:** cross-browser testing, regression strategy, test data, reporting, debugging, and mentoring.
+- **AI in QA:** exploring LLM-assisted test creation, self-healing approaches, and intelligent debugging.
+
+## Featured QA engineering portfolio
+
+These are hands-on framework projects maintained in my GitHub account. The status below reflects the documented state of the latest referenced CI evidence; check the workflow links for the current result.
+
+### 1. Enterprise Playwright UI Automation
+
+[![Playwright CI](https://github.com/sanj29/Learn_playwright_with_typescript/actions/workflows/playwright.yml/badge.svg?branch=master)](https://github.com/sanj29/Learn_playwright_with_typescript/actions/workflows/playwright.yml)
+
+**Playwright + TypeScript | POM | Fixtures | Chromium / Firefox / WebKit**
+
+- Layered architecture with reusable page objects and custom fixtures.
+- TodoMVC and SauceDemo business journeys, smoke and regression profiles.
+- HTML/JSON reports, failure screenshots, video, traces, and CI job summaries.
+- **Known follow-up:** inventory sorting scenarios SD-009 and SD-010 currently fail in the recorded cross-browser run; see the [README and evidence](https://github.com/sanj29/Learn_playwright_with_typescript#project-status-and-known-limitations).
+
+[Repository](https://github.com/sanj29/Learn_playwright_with_typescript) · [Latest workflow history](https://github.com/sanj29/Learn_playwright_with_typescript/actions)
+
+### 2. Enterprise API Automation
+
+[![API CI](https://github.com/sanj29/enterprise-api-automation/actions/workflows/api-tests.yml/badge.svg?branch=master)](https://github.com/sanj29/enterprise-api-automation/actions/workflows/api-tests.yml)
+
+**Playwright APIRequestContext + TypeScript | Reusable clients | Ajv schema validation**
+
+- Resource-oriented API client and typed fixtures.
+- Pet CRUD lifecycle, positive/negative scenarios, and JSON schema validation.
+- Node.js 20/22 CI matrix with HTML/JSON reports and job summaries.
+- Uses the public Swagger Petstore sample service; write tests are subject to shared-service data and availability limitations.
+
+[Repository](https://github.com/sanj29/enterprise-api-automation) · [Latest workflow history](https://github.com/sanj29/enterprise-api-automation/actions)
+
+### 3. AI-assisted automation experiments
+
+- [AI Self-Healing Playwright with TypeScript](https://github.com/sanj29/ai-self-healing-playwright_with_ts)
+- [AI-Assisted Hybrid Automation](https://github.com/sanj29/ai-assisted-hybrid-auromation)
+
+These repositories are exploratory portfolio work; please refer to each repository's README for its current implementation and maturity.
+
+### 4. Java Playwright framework
+
+[Playwright Page Object Framework](https://github.com/sanj29/Playwright_PageOpbjectFramework) — Java, Playwright, TestNG, Maven, and GitHub Actions.
+
+## How I approach quality engineering
+
+```mermaid
+flowchart LR
+    A[Product risks and requirements] --> B[QA strategy and test design]
+    B --> C[UI / API automation]
+    C --> D[CI/CD quality gates]
+    D --> E[Reports and actionable feedback]
+    E --> F[Continuous improvement]
+    F --> B
+```
+
+I aim for automation that is reliable, observable, maintainable, and aligned with product risk—not simply a high test count.
+
+## Technology toolkit
+
+**Languages:** TypeScript, JavaScript, Java, Python  
+**UI automation:** Playwright, Selenium, WebdriverIO, Cypress, Appium  
+**API automation:** Playwright API, REST Assured, Karate, Postman  
+**Test frameworks:** TestNG, JUnit, Pytest, Cucumber  
+**CI/CD:** GitHub Actions, Jenkins, GitLab CI, Azure Pipelines  
+**Cloud and containers:** AWS, Azure, GCP, Docker, Kubernetes  
+**Performance and quality:** JMeter, Gatling, LoadRunner, visual regression, reporting
+
+## Connect / collaborate
+
+I am interested in QA Architect, Principal SDET, and Quality Engineering leadership opportunities, as well as meaningful collaboration around automation architecture and AI-assisted QA.
+
+If you are exploring a UI/API automation framework, CI quality gates, or a practical QA automation strategy, feel free to connect through GitHub.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=sanj29&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Quality is my mindset. Testing is my attitude.*
