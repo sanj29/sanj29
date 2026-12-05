@@ -57,6 +57,15 @@ These repositories are exploratory portfolio work; please refer to each reposito
 
 [Playwright Page Object Framework](https://github.com/sanj29/Playwright_PageOpbjectFramework) — Java, Playwright, TestNG, Maven, and GitHub Actions.
 
+
+## Execution evidence
+
+The featured repositories include both CI job summaries and detailed Playwright HTML reports:
+- [UI automation report examples and known sorting failures](https://github.com/sanj29/Learn_playwright_with_typescript#sample-execution-report)
+- [API automation report examples](https://github.com/sanj29/enterprise-api-automation#sample-execution-report)
+
+The UI report exposes browser-specific test results, per-test duration, failure details, and trace access. The API report exposes endpoint-level scenarios, individual durations, and execution status. See the linked workflow runs for the source artifacts.
+
 ## How I approach quality engineering
 
 ```mermaid
